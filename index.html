@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>It's Malaak's Birthday!</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="text-top">Happy Birthday 🎂</div>
+
+    <svg viewBox="0 0 512 512">
+        <defs>
+            <clipPath id="heartClip">
+                <path d="
+                    M256 448
+                    C120 300, 64 200, 128 128
+                    C192 64, 256 128, 256 160
+                    C256 128, 320 64, 384 128
+                    C448 200, 392 300, 256 448
+                "/>
+            </clipPath>
+        </defs>
+
+        <image href="image.jpg" width="512" height="512"
+               clip-path="url(#heartClip)" class="heart-image"/>
+
+        <path class="heart-path" d="
+            M256 448
+            C120 300, 64 200, 128 128
+            C192 64, 256 128, 256 160
+            C256 128, 320 64, 384 128
+            C448 200, 392 300, 256 448
+        "/>
+    </svg>
+
+    <div class="text-bottom">
+        <span class="msg">I Love You Malaak ❤️ </span>
+        <span class="msg">I wish you all the best and I am so proud of you. </span>
+        <span class="msg">You are the best friend I've ever had in my life, </span>
+        <span class="msg">and I am so happy today because it's your birthday. </span>
+        <span class="msg">I would actually give you the world if you wouldn't live too far away. </span>
+        <span class="msg">You taught me how to care about others, </span>
+        <span class="msg">and somehow it only works for you hehe. </span>
+        <span class="msg">I'm so glad that I met you in 2025, </span>
+        <span class="msg">you're my only successful achievement in it. </span>
+        <span class="msg">Thank you for your kindness, your cuteness, </span>
+        <span class="msg">and your pure innocent personality. </span>
+        <span class="msg">Your name Malaak means an angel in Arabic, </span>
+        <span class="msg">and honestly everything about you is angelic. </span>
+        <span class="msg final">Happy Birthday MY ANGEL ❤️ I love you so much Malaaku ❤️</span>
+    </div>
+</div>
+
+<script>
+const msgs = document.querySelectorAll('.msg');
+
+msgs.forEach((msg, index) => {
+    setTimeout(() => {
+        msg.classList.add('show');
+    }, index * 1200); // سرعة الظهور
+});
+
+// 🎉
+const partyEmojis = 40;
+for (let i = 0; i < partyEmojis; i++) {
+    const emoji = document.createElement('div');
+    emoji.className = 'party';
+    emoji.innerText = '🎉';
+    emoji.style.left = Math.random() * 100 + '%';
+    emoji.style.fontSize = (Math.random() * 18 + 18) + 'px';
+    emoji.style.animationDuration = (Math.random() * 3 + 4) + 's';
+    emoji.style.animationDelay = (Math.random() * 2) + 's';
+    document.body.appendChild(emoji);
+}
+</script>
+
+</body>
+</html>
